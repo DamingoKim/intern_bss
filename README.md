@@ -222,6 +222,6 @@ Odoo ERP 커스텀 모듈 개발 · 사내 PMS · 영업 목표 관리 · 기업
     <img src="https://images.seeklogo.com/logo-png/30/2/github-logo-png_seeklogo-304612.png" alt="GitHub" height="28"/>
   </a>
   <a href="https://www.blue-stone.net" style="text-decoration: none; margin-left: 12px;">
-    <img src="https://www.blue-stone.kr/logo/logo.png" alt="Blue Stone Solutions" height="28"/>
+    <img src="https://clogo.saramin.co.kr/company/logo/202607/01/thi3f393_10kr-x8dxnf_logo.jpeg" alt="Blue Stone Solutions" height="28"/>
   </a>
 </div>
